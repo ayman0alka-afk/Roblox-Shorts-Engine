@@ -1,0 +1,124 @@
+{
+  "title": "The Impossible Clues | Episode 3",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "caption": {
+    "preset": "story_highlight",
+    "keyColors": ["#b85b50"],
+    "activeColor": "#e8e0d2"
+  },
+  "music": "audio/bg.mp3",
+  "musicVolume": 0.10,
+  "voice": {
+    "provider": "offline"
+  },
+  "keys": [
+    "Klein",
+    "bedroom",
+    "journal",
+    "photograph",
+    "symbol",
+    "window",
+    "city",
+    "question"
+  ],
+  "places": [
+    {
+      "name": "the unfamiliar bedroom",
+      "lines": [1, 2, 3, 4, 5, 6, 7],
+      "build": "room:bedroom"
+    }
+  ],
+  "beats": [
+    {
+      "line": "Klein searched the unfamiliar room, hoping to find one clear answer.",
+      "seconds": 4.2,
+      "speaker": "Narrator",
+      "emotion": "worried",
+      "delivery": "slow, controlled",
+      "pauseAfter": "breath",
+      "style": "town",
+      "scene": "mystery"
+    },
+    {
+      "line": "Instead, every object raised another question.",
+      "seconds": 2.8,
+      "speaker": "Narrator",
+      "emotion": "uneasy",
+      "delivery": "measured",
+      "pauseAfter": "beat",
+      "style": "town",
+      "scene": "mystery"
+    },
+    {
+      "line": "An unfamiliar journal. A photograph. A symbol he could not explain.",
+      "seconds": 4.8,
+      "speaker": "Narrator",
+      "emotion": "curious",
+      "delivery": "slightly faster",
+      "pauseAfter": "breath",
+      "style": "town",
+      "scene": "mystery"
+    },
+    {
+      "line": "He turned the photograph over, searching for a name.",
+      "seconds": 3.8,
+      "speaker": "Narrator",
+      "emotion": "focused",
+      "delivery": "quiet",
+      "pauseAfter": "beat",
+      "style": "town",
+      "scene": "mystery"
+    },
+    {
+      "line": "There was no explanation. Only a strange mark.",
+      "seconds": 3.4,
+      "speaker": "Narrator",
+      "emotion": "tense",
+      "delivery": "slow dread",
+      "pauseAfter": "beat",
+      "style": "town",
+      "scene": "mystery"
+    },
+    {
+      "line": "Outside, the city carried on as if nothing had changed.",
+      "seconds": 4.0,
+      "speaker": "Narrator",
+      "emotion": "somber",
+      "delivery": "calm",
+      "pauseAfter": "breath",
+      "style": "town",
+      "scene": "mystery"
+    },
+    {
+      "line": "But Klein was beginning to suspect that this life was not his own.",
+      "seconds": 4.8,
+      "speaker": "Narrator",
+      "emotion": "urgent",
+      "delivery": "build to reveal",
+      "pauseAfter": "twist",
+      "style": "town",
+      "scene": "mystery"
+    },
+    {
+      "line": "And the symbol in that photograph might be the first clue.",
+      "seconds": 4.0,
+      "speaker": "Narrator",
+      "emotion": "whispered",
+      "delivery": "slow dread",
+      "pauseAfter": "twist",
+      "style": "town",
+      "scene": "mystery"
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -18,
+    "cues": [
+      { "at": 0, "mood": "tense" },
+      { "at": 13, "mood": "reveal" },
+      { "at": 27, "mood": "tense" }
+    ]
+  }
+}
